@@ -91,3 +91,14 @@ h1, h2, h3, h4, h5, h6 {
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: var(--background); }
 ::-webkit-scrollbar-thumb { background: var(--surface-highest); border-radius: 9999px; }
+
+/* Navbar responsive layout */
+.desktop-nav    { display: none !important; }
+.desktop-social { display: none !important; }
+.mobile-toggle  { display: block !important; }
+
+@media (min-width: 768px) {
+  .desktop-nav    { display: flex !important; }
+  .desktop-social { display: flex !important; }
+  .mobile-toggle  { display: none !important; }
+}

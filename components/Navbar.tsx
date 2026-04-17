@@ -227,16 +227,6 @@ export default function Navbar() {
         </div>
       </div>
 
-      <style jsx>{`
-        .desktop-nav { display: none; }
-        .desktop-social { display: none; }
-        .mobile-toggle { display: block; }
-        @media (min-width: 768px) {
-          .desktop-nav { display: flex; }
-          .desktop-social { display: flex; }
-          .mobile-toggle { display: none; }
-        }
-      `}</style>
     </nav>
   );
 }
